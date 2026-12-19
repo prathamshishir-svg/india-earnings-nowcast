@@ -1,0 +1,715 @@
+company_id,fiscal_quarter,revenue_cr,reported_on,basis,comparable_prior_year_cr,source_url,note
+MARUTI,FY17Q1,634.7,2016-07-29,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY17Q2,708.3,2016-11-01,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY17Q3,773.8,2017-01-27,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY17Q4,710.3,2017-05-07,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY18Q1,653.6,2017-08-02,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY18Q2,670.1,2017-10-19,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY18Q3,745.6,2018-02-03,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY18Q4,772.7,2018-05-08,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY19Q1,730.7,2018-07-29,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY19Q2,746.1,2018-10-22,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY19Q3,860.4,2019-01-29,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY19Q4,865.2,2019-05-13,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY20Q1,865.9,2019-08-03,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY20Q2,915.9,2019-10-27,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY20Q3,1135.2,2020-01-21,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY20Q4,1097.5,2020-04-26,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY21Q1,401.9,2020-07-19,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY21Q2,1077.4,2020-10-16,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY21Q3,1231.9,2021-01-29,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY21Q4,1227.2,2021-05-05,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY22Q1,1181.5,2021-07-30,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY22Q2,1216.3,2021-10-22,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY22Q3,1255.8,2022-01-30,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY22Q4,1226.5,2022-05-07,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY23Q1,1194.1,2022-07-24,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY23Q2,1225.0,2022-11-03,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY23Q3,1281.6,2023-02-13,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY23Q4,1310.7,2023-05-05,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY24Q1,1226.4,2023-07-29,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY24Q2,1313.3,2023-11-03,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY24Q3,1675.9,2024-02-11,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY24Q4,1643.5,2024-05-02,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY25Q1,1576.5,2024-08-09,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY25Q2,1811.2,2024-11-02,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY25Q3,2002.2,2025-01-21,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY25Q4,1996.8,2025-05-06,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY26Q1,1834.0,2025-07-24,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY26Q2,1999.3,2025-10-21,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY26Q3,2102.3,2026-01-20,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY26Q4,2067.1,2026-05-14,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY27Q1,1720.1,2026-07-16,consolidated revenue from operations,,SYNTHETIC,sample data
+MARUTI,FY27Q2,1915.7,2026-11-13,consolidated revenue from operations,,SYNTHETIC,sample data
+MM,FY17Q1,129.9,2016-07-17,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY17Q2,137.8,2016-11-05,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY17Q3,142.6,2017-02-10,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY17Q4,149.3,2017-04-24,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY18Q1,140.1,2017-07-21,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY18Q2,161.9,2017-11-11,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY18Q3,180.3,2018-01-28,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY18Q4,177.0,2018-04-25,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY19Q1,174.9,2018-07-26,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY19Q2,199.8,2018-10-30,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY19Q3,224.3,2019-02-07,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY19Q4,216.0,2019-04-23,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY20Q1,217.2,2019-07-27,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY20Q2,221.6,2019-11-10,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY20Q3,243.7,2020-01-20,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY20Q4,232.0,2020-04-28,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY21Q1,77.2,2020-07-26,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY21Q2,212.8,2020-11-01,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY21Q3,245.7,2021-01-28,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY21Q4,238.6,2021-04-27,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY22Q1,231.9,2021-07-20,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY22Q2,245.6,2021-11-05,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY22Q3,269.4,2022-01-18,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY22Q4,289.8,2022-04-29,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY23Q1,257.8,2022-07-16,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY23Q2,299.0,2022-10-18,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY23Q3,351.4,2023-01-25,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY23Q4,354.1,2023-05-10,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY24Q1,327.0,2023-08-09,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY24Q2,366.4,2023-10-17,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY24Q3,392.4,2024-01-28,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY24Q4,402.2,2024-05-13,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY25Q1,362.6,2024-07-19,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY25Q2,384.3,2024-10-18,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY25Q3,448.4,2025-01-29,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY25Q4,397.0,2025-04-18,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY26Q1,384.6,2025-08-09,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY26Q2,411.7,2025-10-27,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY26Q3,467.6,2026-01-31,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY26Q4,409.5,2026-05-09,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY27Q1,411.8,2026-08-07,standalone revenue from operations,,SYNTHETIC,sample data
+MM,FY27Q2,447.8,2026-10-29,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY17Q1,169.1,2016-07-28,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY17Q2,178.5,2016-10-19,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY17Q3,205.9,2017-02-04,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY17Q4,211.7,2017-04-16,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY18Q1,197.9,2017-08-04,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY18Q2,206.2,2017-10-20,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY18Q3,242.6,2018-01-23,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY18Q4,247.6,2018-04-28,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY19Q1,236.3,2018-08-04,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY19Q2,250.0,2018-10-22,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY19Q3,254.4,2019-02-09,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY19Q4,234.6,2019-05-01,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY20Q1,235.9,2019-07-18,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY20Q2,251.4,2019-11-13,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY20Q3,260.7,2020-01-28,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY20Q4,257.3,2020-04-29,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY21Q1,87.9,2020-07-29,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY21Q2,237.6,2020-10-20,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY21Q3,323.6,2021-01-30,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY21Q4,287.7,2021-05-07,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY22Q1,305.8,2021-07-22,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY22Q2,346.8,2021-10-24,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY22Q3,351.8,2022-01-18,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY22Q4,378.1,2022-04-23,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY23Q1,354.3,2022-07-31,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY23Q2,390.3,2022-10-17,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY23Q3,438.4,2023-01-31,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY23Q4,389.2,2023-05-05,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY24Q1,359.2,2023-08-09,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY24Q2,405.4,2023-10-18,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY24Q3,407.1,2024-02-07,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY24Q4,398.0,2024-04-23,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY25Q1,364.0,2024-07-17,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY25Q2,390.1,2024-11-04,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY25Q3,466.9,2025-01-21,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY25Q4,449.8,2025-05-09,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY26Q1,434.5,2025-07-27,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY26Q2,465.3,2025-10-25,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY26Q3,555.2,2026-01-25,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY26Q4,599.7,2026-05-10,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY27Q1,495.7,2026-08-10,standalone revenue from operations,,SYNTHETIC,sample data
+TVSMOTOR,FY27Q2,585.9,2026-10-15,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY17Q1,299.3,2016-07-21,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY17Q2,333.6,2016-10-25,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY17Q3,407.4,2017-02-06,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY17Q4,441.1,2017-04-28,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY18Q1,393.3,2017-08-10,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY18Q2,440.7,2017-10-23,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY18Q3,504.1,2018-02-10,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY18Q4,437.3,2018-05-12,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY19Q1,400.4,2018-08-06,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY19Q2,430.7,2018-11-01,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY19Q3,474.2,2019-01-25,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY19Q4,450.6,2019-04-24,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY20Q1,398.4,2019-08-13,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY20Q2,446.4,2019-10-23,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY20Q3,501.8,2020-02-01,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY20Q4,495.1,2020-05-11,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY21Q1,170.9,2020-08-07,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY21Q2,496.3,2020-10-29,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY21Q3,579.5,2021-02-01,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY21Q4,575.9,2021-05-13,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY22Q1,543.2,2021-08-08,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY22Q2,631.1,2021-11-12,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY22Q3,723.7,2022-01-16,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY22Q4,703.4,2022-04-18,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY23Q1,667.0,2022-07-23,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY23Q2,665.4,2022-11-09,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY23Q3,753.4,2023-01-17,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY23Q4,732.3,2023-05-14,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY24Q1,667.4,2023-07-18,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY24Q2,691.3,2023-10-21,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY24Q3,757.9,2024-02-03,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY24Q4,789.6,2024-05-06,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY25Q1,705.5,2024-08-06,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY25Q2,782.0,2024-11-12,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY25Q3,800.4,2025-01-21,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY25Q4,818.6,2025-05-09,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY26Q1,851.6,2025-08-07,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY26Q2,912.0,2025-10-24,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY26Q3,1036.6,2026-02-05,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY26Q4,1029.8,2026-04-25,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY27Q1,1013.8,2026-07-21,standalone revenue from operations,,SYNTHETIC,sample data
+HEROMOTOCO,FY27Q2,1025.5,2026-10-29,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY17Q1,376.2,2016-07-25,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY17Q2,375.3,2016-11-01,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY17Q3,406.4,2017-01-21,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY17Q4,423.4,2017-04-24,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY18Q1,375.5,2017-08-09,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY18Q2,448.5,2017-11-03,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY18Q3,503.1,2018-01-20,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY18Q4,478.4,2018-04-17,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY19Q1,502.4,2018-07-31,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY19Q2,620.4,2018-11-05,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY19Q3,615.0,2019-01-19,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY19Q4,636.5,2019-05-10,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY20Q1,618.0,2019-08-08,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY20Q2,641.2,2019-10-26,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY20Q3,708.0,2020-01-22,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY20Q4,728.8,2020-04-29,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY21Q1,242.4,2020-08-12,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY21Q2,606.2,2020-11-04,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY21Q3,738.6,2021-02-13,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY21Q4,699.5,2021-04-22,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY22Q1,663.6,2021-07-24,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY22Q2,689.5,2021-11-05,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY22Q3,804.6,2022-01-15,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY22Q4,823.6,2022-05-10,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY23Q1,792.1,2022-08-08,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY23Q2,929.9,2022-11-10,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY23Q3,1054.0,2023-02-05,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY23Q4,1075.4,2023-05-01,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY24Q1,975.8,2023-07-18,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY24Q2,1024.6,2023-10-19,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY24Q3,1222.0,2024-01-15,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY24Q4,1223.5,2024-05-07,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY25Q1,1185.1,2024-07-24,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY25Q2,1096.0,2024-10-25,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY25Q3,1312.1,2025-01-23,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY25Q4,1293.1,2025-04-29,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY26Q1,1220.7,2025-07-18,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY26Q2,1254.6,2025-10-17,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY26Q3,1276.9,2026-02-01,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY26Q4,1342.6,2026-05-12,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY27Q1,1285.6,2026-08-09,standalone revenue from operations,,SYNTHETIC,sample data
+BAJAJ-AUTO,FY27Q2,1482.5,2026-10-23,standalone revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY17Q1,534.8,2016-07-31,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY17Q2,601.7,2016-11-09,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY17Q3,658.5,2017-02-11,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY17Q4,717.5,2017-05-11,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY18Q1,679.2,2017-08-01,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY18Q2,719.3,2017-10-30,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY18Q3,801.4,2018-01-28,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY18Q4,761.3,2018-05-11,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY19Q1,750.4,2018-08-05,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY19Q2,850.6,2018-11-11,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY19Q3,843.0,2019-01-29,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY19Q4,827.7,2019-04-15,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY20Q1,715.1,2019-08-04,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY20Q2,827.8,2019-10-30,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY20Q3,844.7,2020-02-02,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY20Q4,829.8,2020-04-26,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY21Q1,304.0,2020-08-05,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY21Q2,786.9,2020-11-05,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY21Q3,931.3,2021-01-24,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY21Q4,893.0,2021-05-11,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY22Q1,962.4,2021-07-16,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY22Q2,1058.1,2021-11-11,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY22Q3,1213.5,2022-02-09,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY22Q4,1186.0,2022-04-27,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY23Q1,1163.6,2022-08-04,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY23Q2,1279.3,2022-10-21,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY23Q3,1390.0,2023-01-15,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY23Q4,1327.5,2023-04-15,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY24Q1,1195.3,2023-07-25,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY24Q2,1255.2,2023-11-03,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY24Q3,1270.4,2024-02-05,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY24Q4,1265.2,2024-05-04,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY25Q1,1155.4,2024-08-07,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY25Q2,1307.4,2024-10-26,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY25Q3,1436.4,2025-01-28,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY25Q4,1436.5,2025-04-20,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY26Q1,1414.0,2025-07-19,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY26Q2,1450.4,2025-11-09,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY26Q3,1671.3,2026-01-30,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY26Q4,1602.8,2026-05-02,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY27Q1,1729.2,2026-07-16,consolidated revenue from operations,,SYNTHETIC,sample data
+EICHERMOT,FY27Q2,1789.5,2026-10-28,consolidated revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY17Q1,282.2,2016-08-10,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY17Q2,288.8,2016-10-16,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY17Q3,313.7,2017-01-25,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY17Q4,305.8,2017-05-03,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY18Q1,298.4,2017-07-22,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY18Q2,302.2,2017-10-15,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY18Q3,331.7,2018-01-24,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY18Q4,328.1,2018-04-28,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY19Q1,305.3,2018-07-26,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY19Q2,321.8,2018-11-13,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY19Q3,355.2,2019-01-16,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY19Q4,357.7,2019-04-19,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY20Q1,333.1,2019-07-24,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY20Q2,378.4,2019-10-17,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY20Q3,444.5,2020-02-03,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY20Q4,451.8,2020-04-27,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY21Q1,160.5,2020-07-20,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY21Q2,440.4,2020-10-22,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY21Q3,529.1,2021-01-17,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY21Q4,488.3,2021-04-28,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY22Q1,481.7,2021-07-31,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY22Q2,468.5,2021-11-12,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY22Q3,536.4,2022-01-15,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY22Q4,521.5,2022-04-26,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY23Q1,484.2,2022-08-02,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY23Q2,500.4,2022-10-26,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY23Q3,550.6,2023-01-26,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY23Q4,537.2,2023-04-18,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY24Q1,548.2,2023-07-26,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY24Q2,600.3,2023-10-21,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY24Q3,634.9,2024-01-18,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY24Q4,676.7,2024-05-14,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY25Q1,671.8,2024-08-02,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY25Q2,738.3,2024-10-30,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY25Q3,852.7,2025-01-18,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY25Q4,823.3,2025-05-08,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY26Q1,719.4,2025-07-27,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY26Q2,866.7,2025-11-02,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY26Q3,952.9,2026-01-28,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY26Q4,834.8,2026-05-12,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY27Q1,804.0,2026-08-01,standalone revenue from operations,,SYNTHETIC,sample data
+ASHOKLEY,FY27Q2,858.9,2026-11-09,standalone revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY17Q1,5794.6,2016-08-12,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY17Q2,6271.0,2016-10-24,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY17Q3,7474.3,2017-01-19,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY17Q4,7336.5,2017-04-18,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY18Q1,6869.8,2017-07-22,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY18Q2,7001.3,2017-11-05,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY18Q3,7719.5,2018-01-20,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY18Q4,8324.3,2018-04-15,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY19Q1,7575.4,2018-07-21,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY19Q2,9225.0,2018-10-28,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY19Q3,9165.7,2019-01-24,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY19Q4,9833.0,2019-05-09,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY20Q1,9421.0,2019-07-27,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY20Q2,9825.6,2019-11-11,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY20Q3,11096.6,2020-02-10,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY20Q4,10840.4,2020-04-27,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY21Q1,3436.5,2020-08-08,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY21Q2,10178.3,2020-11-01,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY21Q3,11574.7,2021-01-26,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY21Q4,11911.3,2021-05-02,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY22Q1,10513.1,2021-08-06,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY22Q2,11303.4,2021-10-26,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY22Q3,13240.3,2022-01-26,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY22Q4,12516.0,2022-05-06,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY23Q1,12685.2,2022-07-17,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY23Q2,13796.9,2022-11-10,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY23Q3,15791.2,2023-02-01,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY23Q4,16081.3,2023-04-27,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY24Q1,14563.3,2023-08-03,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY24Q2,16952.9,2023-10-28,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY24Q3,17935.1,2024-02-09,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY24Q4,17400.8,2024-05-06,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY25Q1,15752.1,2024-08-12,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY25Q2,16111.0,2024-10-28,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY25Q3,18679.2,2025-02-10,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY25Q4,19789.1,2025-04-29,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY26Q1,16858.0,2025-07-19,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY26Q2,17865.5,2025-10-26,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY26Q3,19009.3,2026-02-12,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY26Q4,19810.0,2026-05-10,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY27Q1,18239.5,2026-07-26,consolidated revenue from operations,,SYNTHETIC,sample data
+ULTRACEMCO,FY27Q2,19592.5,2026-10-26,consolidated revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY17Q1,9892.0,2016-07-27,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY17Q2,11296.2,2016-10-20,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY17Q3,12246.1,2017-02-04,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY17Q4,11818.0,2017-04-20,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY18Q1,11513.3,2017-07-18,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY18Q2,11924.1,2017-11-13,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY18Q3,13027.1,2018-02-02,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY18Q4,14068.8,2018-04-26,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY19Q1,12828.0,2018-07-21,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY19Q2,14163.6,2018-11-08,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY19Q3,16652.8,2019-02-05,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY19Q4,16487.1,2019-05-10,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY20Q1,16014.2,2019-07-29,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY20Q2,15824.5,2019-10-23,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY20Q3,18009.5,2020-02-10,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY20Q4,17836.2,2020-05-12,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY21Q1,5843.8,2020-07-31,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY21Q2,16543.6,2020-11-08,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY21Q3,19485.4,2021-01-24,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY21Q4,18252.6,2021-05-07,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY22Q1,16541.1,2021-07-28,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY22Q2,18827.3,2021-10-16,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY22Q3,20430.9,2022-01-25,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY22Q4,19457.8,2022-04-19,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY23Q1,19718.3,2022-08-04,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY23Q2,22259.0,2022-10-16,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY23Q3,25655.8,2023-01-26,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY23Q4,24267.6,2023-05-03,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY24Q1,23203.6,2023-07-21,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY24Q2,25854.7,2023-10-21,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY24Q3,27222.0,2024-02-08,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY24Q4,26994.4,2024-04-15,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY25Q1,24724.9,2024-07-25,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY25Q2,27083.7,2024-10-20,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY25Q3,28020.3,2025-02-05,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY25Q4,28848.8,2025-05-13,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY26Q1,25600.7,2025-08-11,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY26Q2,26785.0,2025-11-06,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY26Q3,29940.8,2026-01-31,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY26Q4,32699.6,2026-04-15,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY27Q1,27499.2,2026-07-16,standalone revenue from operations,,SYNTHETIC,sample data
+SHREECEM,FY27Q2,29614.5,2026-10-20,standalone revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY17Q1,13219.7,2016-08-09,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY17Q2,13944.8,2016-11-13,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY17Q3,15527.5,2017-01-16,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY17Q4,15496.7,2017-05-06,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY18Q1,14522.0,2017-08-11,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY18Q2,14259.4,2017-10-15,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY18Q3,17522.6,2018-02-07,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY18Q4,17846.1,2018-05-08,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY19Q1,16296.3,2018-07-19,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY19Q2,18484.2,2018-10-30,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY19Q3,21256.0,2019-01-29,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY19Q4,21411.1,2019-04-15,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY20Q1,19343.6,2019-08-03,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY20Q2,19702.5,2019-11-09,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY20Q3,21915.6,2020-01-31,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY20Q4,21844.5,2020-04-23,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY21Q1,7022.8,2020-08-10,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY21Q2,21297.6,2020-10-19,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY21Q3,23729.0,2021-02-02,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY21Q4,23225.5,2021-05-14,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY22Q1,21163.8,2021-08-12,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY22Q2,23647.8,2021-11-04,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY22Q3,25582.5,2022-02-10,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY22Q4,25682.9,2022-04-18,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY23Q1,26900.1,2022-08-10,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY23Q2,26639.3,2022-10-16,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY23Q3,31256.3,2023-01-31,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY23Q4,33223.9,2023-05-01,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY24Q1,28880.1,2023-07-31,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY24Q2,35716.8,2023-10-15,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY24Q3,36579.4,2024-01-16,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY24Q4,35584.8,2024-05-12,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY25Q1,32184.7,2024-08-05,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY25Q2,35212.3,2024-10-22,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY25Q3,38454.6,2025-02-13,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY25Q4,39565.6,2025-04-29,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY26Q1,35502.7,2025-07-31,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY26Q2,36215.0,2025-11-04,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY26Q3,39279.0,2026-01-30,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY26Q4,40207.9,2026-05-08,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY27Q1,36583.2,2026-08-07,consolidated revenue from operations,,SYNTHETIC,sample data
+AMBUJACEM,FY27Q2,41725.1,2026-11-11,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY17Q1,8829.1,2016-07-20,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY17Q2,8828.9,2016-11-13,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY17Q3,9952.5,2017-02-09,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY17Q4,9611.2,2017-04-18,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY18Q1,9348.4,2017-07-26,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY18Q2,8761.6,2017-10-20,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY18Q3,10747.8,2018-01-27,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY18Q4,10197.4,2018-05-08,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY19Q1,9606.1,2018-07-24,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY19Q2,11120.0,2018-10-24,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY19Q3,11442.5,2019-01-27,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY19Q4,13029.7,2019-04-27,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY20Q1,11727.3,2019-07-24,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY20Q2,12347.8,2019-10-24,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY20Q3,13112.7,2020-02-03,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY20Q4,12969.4,2020-05-11,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY21Q1,4123.2,2020-08-05,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY21Q2,12267.3,2020-10-28,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY21Q3,14086.9,2021-02-01,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY21Q4,13081.9,2021-05-03,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY22Q1,11548.9,2021-07-30,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY22Q2,13063.0,2021-10-20,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY22Q3,14685.4,2022-01-29,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY22Q4,13525.7,2022-05-09,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY23Q1,13655.1,2022-08-01,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY23Q2,14173.2,2022-10-23,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY23Q3,16810.8,2023-02-02,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY23Q4,16065.2,2023-04-23,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY24Q1,14479.4,2023-07-31,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY24Q2,17292.8,2023-11-09,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY24Q3,18995.7,2024-01-30,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY24Q4,18002.4,2024-05-04,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY25Q1,15409.7,2024-07-31,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY25Q2,17200.4,2024-11-07,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY25Q3,18389.8,2025-01-19,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY25Q4,17761.6,2025-04-29,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY26Q1,17047.5,2025-07-26,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY26Q2,16372.7,2025-11-08,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY26Q3,17359.9,2026-02-08,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY26Q4,19430.2,2026-04-18,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY27Q1,17438.4,2026-07-18,consolidated revenue from operations,,SYNTHETIC,sample data
+DALBHARAT,FY27Q2,18709.6,2026-10-17,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY17Q1,8221.8,2016-07-17,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY17Q2,8948.4,2016-10-25,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY17Q3,10362.5,2017-01-26,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY17Q4,9827.6,2017-04-20,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY18Q1,9388.4,2017-08-08,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY18Q2,9765.4,2017-11-04,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY18Q3,11312.8,2018-01-23,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY18Q4,12245.8,2018-05-04,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY19Q1,10946.7,2018-08-07,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY19Q2,12313.9,2018-10-16,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY19Q3,13350.6,2019-02-01,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY19Q4,14366.3,2019-04-27,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY20Q1,13685.5,2019-07-19,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY20Q2,13544.1,2019-11-01,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY20Q3,15520.7,2020-02-07,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY20Q4,14966.8,2020-04-29,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY21Q1,4902.2,2020-08-04,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY21Q2,14367.5,2020-10-29,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY21Q3,16726.3,2021-01-23,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY21Q4,16336.4,2021-04-23,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY22Q1,15113.0,2021-07-19,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY22Q2,17142.0,2021-10-20,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY22Q3,17767.5,2022-01-29,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY22Q4,17849.8,2022-05-11,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY23Q1,19307.1,2022-08-01,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY23Q2,20194.7,2022-10-24,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY23Q3,22364.1,2023-02-02,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY23Q4,22502.6,2023-04-29,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY24Q1,20961.1,2023-08-09,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY24Q2,24555.5,2023-11-05,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY24Q3,27401.8,2024-01-28,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY24Q4,25407.7,2024-04-29,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY25Q1,23023.3,2024-07-20,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY25Q2,24616.4,2024-10-29,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY25Q3,29284.0,2025-02-01,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY25Q4,27881.7,2025-04-22,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY26Q1,24654.0,2025-08-12,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY26Q2,25392.9,2025-11-07,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY26Q3,31098.6,2026-02-10,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY26Q4,30747.9,2026-04-25,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY27Q1,25564.3,2026-08-12,consolidated revenue from operations,,SYNTHETIC,sample data
+JKCEMENT,FY27Q2,30608.3,2026-10-22,consolidated revenue from operations,,SYNTHETIC,sample data
+HDFCBANK,FY17Q1,3786.1,2016-07-18,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY17Q2,3919.0,2016-10-26,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY17Q3,3812.8,2017-02-02,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY17Q4,4011.1,2017-04-19,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY18Q1,4168.1,2017-08-09,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY18Q2,4464.7,2017-11-12,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY18Q3,4553.5,2018-02-12,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY18Q4,4532.2,2018-04-15,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY19Q1,4818.1,2018-07-29,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY19Q2,4579.2,2018-11-03,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY19Q3,4929.6,2019-02-05,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY19Q4,5085.5,2019-04-22,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY20Q1,5080.3,2019-07-17,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY20Q2,5243.3,2019-10-23,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY20Q3,5441.5,2020-02-10,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY20Q4,5596.7,2020-05-01,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY21Q1,2095.2,2020-08-13,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY21Q2,5720.4,2020-10-29,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY21Q3,6410.6,2021-01-21,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY21Q4,6783.1,2021-05-10,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY22Q1,6955.8,2021-08-10,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY22Q2,7493.3,2021-10-28,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY22Q3,7909.7,2022-02-04,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY22Q4,7909.5,2022-04-16,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY23Q1,8351.8,2022-08-03,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY23Q2,8463.4,2022-11-09,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY23Q3,8599.5,2023-01-29,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY23Q4,8366.4,2023-05-06,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY24Q1,8313.9,2023-08-09,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY24Q2,8853.4,2023-10-24,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY24Q3,8843.2,2024-02-09,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY24Q4,9728.9,2024-04-15,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY25Q1,9564.2,2024-07-30,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY25Q2,10224.1,2024-10-20,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY25Q3,10847.4,2025-02-02,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY25Q4,11212.5,2025-04-30,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY26Q1,11459.7,2025-07-18,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY26Q2,11416.8,2025-11-08,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY26Q3,12811.3,2026-02-10,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY26Q4,12148.2,2026-04-24,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY27Q1,12675.5,2026-08-03,standalone interest earned,,SYNTHETIC,sample data
+HDFCBANK,FY27Q2,13201.8,2026-11-01,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY17Q1,4731.6,2016-07-16,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY17Q2,4885.5,2016-10-16,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY17Q3,5018.1,2017-01-30,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY17Q4,5211.9,2017-05-02,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY18Q1,5459.3,2017-08-06,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY18Q2,5573.9,2017-11-03,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY18Q3,5437.8,2018-01-21,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY18Q4,5894.5,2018-04-22,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY19Q1,6093.9,2018-07-23,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY19Q2,6148.1,2018-10-25,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY19Q3,6146.1,2019-02-09,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY19Q4,6024.7,2019-04-27,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY20Q1,6297.4,2019-07-24,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY20Q2,6573.9,2019-10-19,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY20Q3,6255.1,2020-02-04,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY20Q4,6598.4,2020-05-14,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY21Q1,2422.5,2020-08-13,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY21Q2,7077.7,2020-11-02,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY21Q3,7569.0,2021-02-07,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY21Q4,8004.2,2021-05-11,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY22Q1,8457.0,2021-08-07,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY22Q2,8834.4,2021-11-03,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY22Q3,8870.6,2022-01-29,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY22Q4,9234.1,2022-04-30,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY23Q1,9158.4,2022-08-03,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY23Q2,9108.4,2022-10-21,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY23Q3,9662.5,2023-01-22,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY23Q4,9353.3,2023-04-17,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY24Q1,9918.4,2023-08-13,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY24Q2,9904.3,2023-10-17,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY24Q3,9950.9,2024-02-01,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY24Q4,10332.0,2024-04-23,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY25Q1,10287.1,2024-08-11,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY25Q2,10563.8,2024-10-23,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY25Q3,12247.0,2025-02-05,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY25Q4,11143.3,2025-05-04,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY26Q1,11982.9,2025-08-09,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY26Q2,12595.4,2025-10-18,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY26Q3,13751.6,2026-01-19,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY26Q4,12495.2,2026-04-17,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY27Q1,13279.8,2026-07-31,standalone interest earned,,SYNTHETIC,sample data
+ICICIBANK,FY27Q2,14654.2,2026-11-06,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY17Q1,1458.2,2016-08-01,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY17Q2,1499.7,2016-10-20,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY17Q3,1470.7,2017-01-24,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY17Q4,1538.2,2017-04-19,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY18Q1,1725.3,2017-08-05,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY18Q2,1707.1,2017-10-30,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY18Q3,1709.3,2018-01-16,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY18Q4,1720.2,2018-04-19,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY19Q1,1839.6,2018-08-09,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY19Q2,1925.5,2018-10-19,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY19Q3,1920.0,2019-02-10,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY19Q4,1968.3,2019-04-25,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY20Q1,1947.7,2019-07-28,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY20Q2,2074.8,2019-10-22,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY20Q3,2017.5,2020-01-21,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY20Q4,2227.4,2020-04-24,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY21Q1,811.6,2020-08-01,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY21Q2,2200.6,2020-10-24,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY21Q3,2613.2,2021-01-27,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY21Q4,2545.8,2021-05-06,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY22Q1,2671.8,2021-08-12,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY22Q2,2821.6,2021-11-06,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY22Q3,3010.0,2022-01-16,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY22Q4,3056.3,2022-04-22,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY23Q1,3067.9,2022-08-08,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY23Q2,2939.8,2022-10-25,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY23Q3,3345.5,2023-02-06,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY23Q4,3166.3,2023-05-08,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY24Q1,3304.3,2023-07-17,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY24Q2,3117.0,2023-11-09,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY24Q3,3405.2,2024-01-27,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY24Q4,3616.4,2024-05-14,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY25Q1,3577.1,2024-07-22,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY25Q2,3666.3,2024-10-31,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY25Q3,4110.9,2025-02-05,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY25Q4,4096.7,2025-04-24,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY26Q1,4226.8,2025-07-26,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY26Q2,4513.6,2025-10-31,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY26Q3,4730.3,2026-02-08,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY26Q4,4561.2,2026-05-02,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY27Q1,4827.4,2026-07-17,standalone interest earned,,SYNTHETIC,sample data
+AXISBANK,FY27Q2,5107.1,2026-10-29,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY17Q1,3114.4,2016-07-26,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY17Q2,3197.2,2016-10-20,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY17Q3,3343.8,2017-02-05,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY17Q4,3457.2,2017-05-09,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY18Q1,3589.2,2017-07-21,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY18Q2,3948.0,2017-11-01,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY18Q3,4008.6,2018-02-10,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY18Q4,3838.5,2018-04-19,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY19Q1,3978.7,2018-07-18,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY19Q2,4208.1,2018-10-28,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY19Q3,4496.0,2019-02-10,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY19Q4,4409.3,2019-05-04,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY20Q1,4608.1,2019-07-20,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY20Q2,4642.4,2019-11-11,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY20Q3,4743.9,2020-02-13,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY20Q4,4949.1,2020-05-14,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY21Q1,1902.5,2020-07-24,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY21Q2,5271.7,2020-10-28,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY21Q3,5792.7,2021-01-25,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY21Q4,6186.7,2021-04-28,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY22Q1,6667.3,2021-08-09,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY22Q2,6855.8,2021-10-21,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY22Q3,7299.0,2022-02-09,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY22Q4,7499.0,2022-04-23,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY23Q1,7708.2,2022-08-05,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY23Q2,7596.1,2022-11-02,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY23Q3,8174.6,2023-01-25,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY23Q4,7795.6,2023-05-02,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY24Q1,8597.0,2023-08-12,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY24Q2,8230.7,2023-10-27,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY24Q3,8428.6,2024-01-27,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY24Q4,9099.5,2024-04-26,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY25Q1,9146.8,2024-08-08,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY25Q2,9637.3,2024-10-15,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY25Q3,10893.5,2025-01-16,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY25Q4,10549.6,2025-04-27,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY26Q1,10658.8,2025-07-17,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY26Q2,11603.2,2025-10-22,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY26Q3,12561.6,2026-01-30,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY26Q4,12232.4,2026-04-15,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY27Q1,12606.9,2026-08-10,standalone interest earned,,SYNTHETIC,sample data
+KOTAKBANK,FY27Q2,13643.2,2026-10-28,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY17Q1,1599.0,2016-07-24,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY17Q2,1602.4,2016-11-06,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY17Q3,1650.3,2017-02-07,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY17Q4,1748.9,2017-04-20,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY18Q1,1788.3,2017-08-13,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY18Q2,1857.6,2017-10-30,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY18Q3,1958.2,2018-01-23,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY18Q4,1958.3,2018-05-01,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY19Q1,1976.2,2018-08-07,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY19Q2,2018.2,2018-10-31,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY19Q3,2153.4,2019-01-27,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY19Q4,2061.1,2019-05-01,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY20Q1,2144.2,2019-08-11,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY20Q2,2184.6,2019-11-13,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY20Q3,2234.8,2020-01-31,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY20Q4,2286.1,2020-04-19,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY21Q1,895.9,2020-08-05,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY21Q2,2468.6,2020-10-18,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY21Q3,2751.5,2021-02-02,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY21Q4,2774.8,2021-05-03,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY22Q1,2950.6,2021-08-10,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY22Q2,2974.8,2021-10-22,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY22Q3,3135.3,2022-02-05,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY22Q4,3215.4,2022-04-24,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY23Q1,3437.7,2022-08-10,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY23Q2,3371.1,2022-11-09,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY23Q3,3576.3,2023-02-02,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY23Q4,3312.9,2023-04-16,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY24Q1,3485.6,2023-07-22,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY24Q2,3390.5,2023-10-23,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY24Q3,3660.0,2024-01-19,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY24Q4,3943.9,2024-04-24,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY25Q1,3895.4,2024-08-01,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY25Q2,3962.4,2024-11-05,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY25Q3,4238.2,2025-02-06,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY25Q4,4207.6,2025-04-24,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY26Q1,4358.7,2025-07-19,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY26Q2,4504.6,2025-10-21,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY26Q3,5059.4,2026-02-11,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY26Q4,4736.5,2026-04-22,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY27Q1,5120.7,2026-07-17,standalone interest earned,,SYNTHETIC,sample data
+SBIN,FY27Q2,5059.0,2026-10-22,standalone interest earned,,SYNTHETIC,sample data

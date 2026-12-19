@@ -1,0 +1,18 @@
+company_id,name,sector,nse_symbol,revenue_basis,vahan_maker_patterns,sales_series,ici_series,rbi_series,notes
+MARUTI,Maruti Suzuki India,autos,MARUTI,consolidated revenue from operations,MARUTI SUZUKI,MARUTI_total_units,,,Amalgamation restated from 1 Apr 2025: check the filing for comparable prior-year figures
+MM,Mahindra & Mahindra,autos,M&M,standalone revenue from operations,MAHINDRA & MAHINDRA|MAHINDRA ELECTRIC,MM_auto_units|MM_tractor_units,,,Use standalone: consolidated includes Mahindra Finance and other businesses
+TVSMOTOR,TVS Motor Company,autos,TVSMOTOR,standalone revenue from operations,TVS MOTOR,TVSMOTOR_total_units,,,Large exports: Vahan only sees domestic registrations
+HEROMOTOCO,Hero MotoCorp,autos,HEROMOTOCO,standalone revenue from operations,HERO MOTOCORP,HEROMOTOCO_total_units,,,
+BAJAJ-AUTO,Bajaj Auto,autos,BAJAJ-AUTO,standalone revenue from operations,BAJAJ AUTO,BAJAJ-AUTO_total_units,,,Large export share: lean on monthly sales releases
+EICHERMOT,Eicher Motors,autos,EICHERMOT,consolidated revenue from operations,ROYAL-ENFIELD|EICHER,EICHERMOT_re_units,,,Royal Enfield drives most revenue; check how the VECV truck JV is treated in consolidated revenue
+ASHOKLEY,Ashok Leyland,autos,ASHOKLEY,standalone revenue from operations,ASHOK LEYLAND,ASHOKLEY_total_units,,,Commercial vehicles: lumpy and cyclical
+ULTRACEMCO,UltraTech Cement,cement,ULTRACEMCO,consolidated revenue from operations,,ULTRACEMCO_volume_mt,ICI_cement,,India Cements and Kesoram acquisitions; results restated from 1 Apr 2024
+SHREECEM,Shree Cement,cement,SHREECEM,standalone revenue from operations,,,ICI_cement,,
+AMBUJACEM,Ambuja Cements,cement,AMBUJACEM,consolidated revenue from operations,,,ICI_cement,,Several acquisitions since 2022: check restatements quarter by quarter
+DALBHARAT,Dalmia Bharat,cement,DALBHARAT,consolidated revenue from operations,,,ICI_cement,,
+JKCEMENT,JK Cement,cement,JKCEMENT,consolidated revenue from operations,,,ICI_cement,,
+HDFCBANK,HDFC Bank,banks,HDFCBANK,standalone interest earned,,,,RBI_nonfood_credit|RBI_personal_loans,Merger with HDFC Ltd effective 1 Jul 2023: break in history
+ICICIBANK,ICICI Bank,banks,ICICIBANK,standalone interest earned,,,,RBI_nonfood_credit|RBI_personal_loans,
+AXISBANK,Axis Bank,banks,AXISBANK,standalone interest earned,,,,RBI_nonfood_credit|RBI_industry,Citibank India consumer business acquired Mar 2023
+KOTAKBANK,Kotak Mahindra Bank,banks,KOTAKBANK,standalone interest earned,,,,RBI_nonfood_credit|RBI_personal_loans,
+SBIN,State Bank of India,banks,SBIN,standalone interest earned,,,,RBI_nonfood_credit|RBI_industry,
