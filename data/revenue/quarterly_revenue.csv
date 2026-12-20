@@ -1,0 +1,255 @@
+company_id,fiscal_quarter,revenue_cr,reported_on,basis,comparable_prior_year_cr,source_url,note
+MARUTI,FY24Q2,37339,2023-11-14,screener consolidated sales,,screener.in,reported_on = legal deadline
+MARUTI,FY24Q3,33513,2024-02-14,screener consolidated sales,,screener.in,reported_on = legal deadline
+MARUTI,FY24Q4,38471,2024-05-30,screener consolidated sales,,screener.in,reported_on = legal deadline
+MARUTI,FY25Q1,35779,2024-08-14,screener consolidated sales,,screener.in,reported_on = legal deadline
+MARUTI,FY25Q3,38764,2025-02-14,screener consolidated sales,,screener.in,reported_on = legal deadline
+MARUTI,FY25Q4,40920,2025-05-30,screener consolidated sales,,screener.in,reported_on = legal deadline
+MARUTI,FY26Q1,38605,2025-08-14,screener consolidated sales,,screener.in,reported_on = legal deadline
+MARUTI,FY26Q2,42344,2025-11-14,screener consolidated sales,,screener.in,reported_on = legal deadline
+MARUTI,FY26Q3,49904,2026-01-28,screener consolidated sales,,screener.in,actual results date
+MARUTI,FY26Q4,52462,2026-05-30,screener consolidated sales,,screener.in,reported_on = legal deadline
+MARUTI,FY27Q1,52470,2026-08-14,screener consolidated sales,,screener.in,reported_on = legal deadline
+MARUTI,FY27Q2,53356,2026-11-14,screener consolidated sales,,screener.in,reported_on = legal deadline
+MM,FY24Q2,25762,2023-11-14,screener standalone sales,,screener.in,reported_on = legal deadline
+MM,FY24Q3,25737,2024-02-14,screener standalone sales,,screener.in,reported_on = legal deadline
+MM,FY24Q4,25434,2024-05-30,screener standalone sales,,screener.in,reported_on = legal deadline
+MM,FY25Q1,27133,2024-08-14,screener standalone sales,,screener.in,reported_on = legal deadline
+MM,FY25Q2,28919,2024-11-14,screener standalone sales,,screener.in,reported_on = legal deadline
+MM,FY25Q3,30964,2025-02-14,screener standalone sales,,screener.in,reported_on = legal deadline
+MM,FY25Q4,31609,2025-05-30,screener standalone sales,,screener.in,reported_on = legal deadline
+MM,FY26Q1,34143,2025-08-14,screener standalone sales,,screener.in,reported_on = legal deadline
+MM,FY26Q2,35080,2025-11-14,screener standalone sales,,screener.in,reported_on = legal deadline
+MM,FY26Q3,38942,2026-02-14,screener standalone sales,,screener.in,reported_on = legal deadline
+MM,FY26Q4,39601,2026-05-30,screener standalone sales,,screener.in,reported_on = legal deadline
+MM,FY27Q1,41959,2026-08-14,screener standalone sales,,screener.in,reported_on = legal deadline
+MM,FY27Q2,44282,2026-11-14,screener standalone sales,,screener.in,reported_on = legal deadline
+TVSMOTOR,FY24Q2,8145,2023-11-14,screener standalone sales,,screener.in,reported_on = legal deadline
+TVSMOTOR,FY24Q3,8245,2024-02-14,screener standalone sales,,screener.in,reported_on = legal deadline
+TVSMOTOR,FY24Q4,8169,2024-05-30,screener standalone sales,,screener.in,reported_on = legal deadline
+TVSMOTOR,FY25Q1,8376,2024-08-14,screener standalone sales,,screener.in,reported_on = legal deadline
+TVSMOTOR,FY25Q2,9228,2024-11-14,screener standalone sales,,screener.in,reported_on = legal deadline
+TVSMOTOR,FY25Q3,9097,2025-02-14,screener standalone sales,,screener.in,reported_on = legal deadline
+TVSMOTOR,FY25Q4,9550,2025-05-30,screener standalone sales,,screener.in,reported_on = legal deadline
+TVSMOTOR,FY26Q1,10081,2025-08-14,screener standalone sales,,screener.in,reported_on = legal deadline
+TVSMOTOR,FY26Q2,11905,2025-11-14,screener standalone sales,,screener.in,reported_on = legal deadline
+TVSMOTOR,FY26Q3,12476,2026-02-14,screener standalone sales,,screener.in,reported_on = legal deadline
+TVSMOTOR,FY26Q4,12808,2026-05-30,screener standalone sales,,screener.in,reported_on = legal deadline
+TVSMOTOR,FY27Q1,13896,2026-08-14,screener standalone sales,,screener.in,reported_on = legal deadline
+TVSMOTOR,FY27Q2,17103,2026-11-14,screener standalone sales,,screener.in,CHECK: +44% YoY jump - merger or one-off?
+HEROMOTOCO,FY24Q2,9445,2023-11-14,screener standalone sales,,screener.in,reported_on = legal deadline
+HEROMOTOCO,FY24Q3,9724,2024-02-14,screener standalone sales,,screener.in,reported_on = legal deadline
+HEROMOTOCO,FY24Q4,9519,2024-05-30,screener standalone sales,,screener.in,reported_on = legal deadline
+HEROMOTOCO,FY25Q1,10144,2024-08-14,screener standalone sales,,screener.in,reported_on = legal deadline
+HEROMOTOCO,FY25Q2,10463,2024-11-14,screener standalone sales,,screener.in,reported_on = legal deadline
+HEROMOTOCO,FY25Q3,10211,2025-02-14,screener standalone sales,,screener.in,reported_on = legal deadline
+HEROMOTOCO,FY25Q4,9939,2025-05-30,screener standalone sales,,screener.in,reported_on = legal deadline
+HEROMOTOCO,FY26Q1,9579,2025-08-14,screener standalone sales,,screener.in,reported_on = legal deadline
+HEROMOTOCO,FY26Q2,12126,2025-11-14,screener standalone sales,,screener.in,reported_on = legal deadline
+HEROMOTOCO,FY26Q3,12328,2026-02-14,screener standalone sales,,screener.in,reported_on = legal deadline
+HEROMOTOCO,FY26Q4,12797,2026-05-30,screener standalone sales,,screener.in,reported_on = legal deadline
+HEROMOTOCO,FY27Q1,12999,2026-08-14,screener standalone sales,,screener.in,reported_on = legal deadline
+HEROMOTOCO,FY27Q2,14687,2026-11-14,screener standalone sales,,screener.in,reported_on = legal deadline
+MARUTI,FY19Q1,22470,2018-08-14,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY19Q2,22443,2018-11-14,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY19Q3,19680,2019-02-14,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY19Q4,21473,2019-05-30,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY20Q1,19732,2019-08-14,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY20Q2,16997,2019-11-14,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY20Q3,20721,2020-02-14,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY20Q4,18207,2020-06-30,moneycontrol total income from operations,,moneycontrol.com,reported_on = COVID-extended deadline
+MARUTI,FY21Q1,4110,2020-09-15,moneycontrol total income from operations,,moneycontrol.com,reported_on = COVID-extended deadline
+MARUTI,FY21Q2,18755,2020-11-14,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY21Q3,23471,2021-02-14,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY21Q4,24034,2021-05-30,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY22Q2,20550,2021-11-14,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY22Q3,23253,2022-02-14,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY22Q4,26749,2022-05-30,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY24Q1,32338,2023-08-14,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY23Q1,26511,2022-08-14,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY23Q2,29942,2022-11-14,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY23Q3,29057,2023-02-14,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MARUTI,FY23Q4,32059,2023-05-30,moneycontrol total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY18Q2,12182,2017-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY18Q3,11577,2018-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY18Q4,13307,2018-05-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY19Q1,13519,2018-08-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY19Q2,12988,2018-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY19Q3,13070,2019-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY19Q4,14035,2019-05-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY20Q1,12922,2019-08-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY20Q2,11076,2019-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY20Q3,12345,2020-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY20Q4,9143,2020-06-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = COVID-extended deadline
+MM,FY21Q1,5602,2020-09-15,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = COVID-extended deadline
+MM,FY21Q2,11710,2020-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY21Q3,14215,2021-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY21Q4,13512,2021-05-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY22Q1,11762,2021-08-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY22Q2,13305,2021-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY22Q3,15238,2022-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY22Q4,17123,2022-05-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY23Q1,19612,2022-08-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY23Q2,20839,2022-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY23Q3,21653,2023-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY23Q4,22571,2023-05-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+MM,FY24Q1,24368,2023-08-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY18Q2,4052,2017-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY18Q3,3684,2018-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY18Q4,3992,2018-05-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY19Q1,4153,2018-08-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY19Q2,4993,2018-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY19Q3,4663,2019-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY19Q4,4384,2019-05-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY20Q1,4468,2019-08-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY20Q2,4347,2019-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY20Q3,4125,2020-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY20Q4,3481,2020-06-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = COVID-extended deadline
+TVSMOTOR,FY21Q1,1431,2020-09-15,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = COVID-extended deadline
+TVSMOTOR,FY21Q2,4605,2020-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY21Q3,5391,2021-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY21Q4,5321,2021-05-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY22Q1,3934,2021-08-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY22Q2,5619,2021-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY22Q3,5706,2022-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY22Q4,5530,2022-05-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY23Q1,6008,2022-08-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY23Q2,7219,2022-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY23Q3,6545,2023-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY23Q4,6604,2023-05-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+TVSMOTOR,FY24Q1,7217,2023-08-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY18Q2,8361,2017-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY18Q3,7305,2018-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY18Q4,8564,2018-05-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY19Q1,8809,2018-08-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY19Q2,9090,2018-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY19Q3,7864,2019-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY19Q4,7884,2019-05-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY20Q1,8030,2019-08-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY20Q2,7570,2019-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY20Q3,6996,2020-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY20Q4,6238,2020-06-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = COVID-extended deadline
+HEROMOTOCO,FY21Q1,2971,2020-09-15,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = COVID-extended deadline
+HEROMOTOCO,FY21Q2,9367,2020-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY21Q3,9775,2021-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY21Q4,8685,2021-05-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY22Q1,5487,2021-08-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY22Q2,8453,2021-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY22Q3,7883,2022-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY22Q4,7421,2022-05-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY23Q1,8392,2022-08-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY23Q2,9075,2022-11-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY23Q3,8030,2023-02-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY23Q4,8306,2023-05-30,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+HEROMOTOCO,FY24Q1,8767,2023-08-14,moneycontrol standalone total income from operations,,moneycontrol.com,reported_on = legal deadline
+BAJAJ-AUTO,FY18Q2,6461,2017-11-14,moneycontrol standalone net sales,,moneycontrol.com,net sales used: other operating income has gaps
+BAJAJ-AUTO,FY18Q3,6246,2018-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY18Q4,6650,2018-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY19Q1,7267,2018-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY19Q2,7831,2018-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY19Q3,7243,2019-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY19Q4,7225,2019-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY20Q1,7565,2019-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY20Q2,7499,2019-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY20Q3,7436,2020-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY20Q4,6610,2020-06-30,moneycontrol standalone net sales,,moneycontrol.com,COVID-extended deadline
+BAJAJ-AUTO,FY21Q1,2948,2020-09-15,moneycontrol standalone net sales,,moneycontrol.com,COVID-extended deadline
+BAJAJ-AUTO,FY21Q2,7041,2020-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY21Q3,8730,2021-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY21Q4,8412,2021-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY22Q1,7216,2021-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY22Q2,8385,2021-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY22Q3,8805,2022-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY22Q4,7728,2022-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY23Q1,7768,2022-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY23Q2,9911,2022-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY23Q3,9315,2023-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY23Q4,8631,2023-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY24Q1,10048,2023-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY24Q2,10777,2023-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY24Q3,12113,2024-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY24Q4,11484,2024-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY25Q1,11928,2024-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY25Q2,13127,2024-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY25Q3,12806,2025-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY25Q4,11695,2025-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY26Q1,12081,2025-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY26Q2,14424,2025-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY26Q3,14381,2026-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY26Q4,15225,2026-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY27Q1,16461,2026-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+BAJAJ-AUTO,FY27Q2,18879,2026-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+EICHERMOT,FY18Q2,2161,2017-11-14,moneycontrol consolidated net sales,,moneycontrol.com,net sales used: other operating income has gaps
+EICHERMOT,FY18Q3,2250,2018-02-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY18Q4,2517,2018-05-30,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY19Q1,2531,2018-08-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY19Q2,2395,2018-11-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY19Q3,2328,2019-02-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY19Q4,2459,2019-05-30,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY20Q1,2361,2019-08-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY20Q2,2171,2019-11-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY20Q3,2350,2020-02-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY20Q4,2190,2020-06-30,moneycontrol consolidated net sales,,moneycontrol.com,COVID-extended deadline
+EICHERMOT,FY21Q1,809,2020-09-15,moneycontrol consolidated net sales,,moneycontrol.com,COVID-extended deadline
+EICHERMOT,FY21Q2,2133,2020-11-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY21Q3,2809,2021-02-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY21Q4,2930,2021-05-30,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY22Q1,1974,2021-08-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY22Q2,2249,2021-11-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY22Q3,2880,2022-02-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY22Q4,3140,2022-05-30,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY23Q1,3325,2022-08-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY23Q2,3453,2022-11-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY23Q3,3665,2023-02-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY23Q4,3731,2023-05-30,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY24Q1,3912,2023-08-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY24Q2,4114,2023-11-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY24Q3,4178,2024-02-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY24Q4,4173,2024-05-30,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY25Q1,4313,2024-08-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY25Q2,4186,2024-11-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY25Q3,4888,2025-02-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY25Q4,5150,2025-05-30,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY26Q1,4945,2025-08-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY26Q2,6071,2025-11-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY26Q3,5999,2026-02-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY26Q4,5960,2026-05-30,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY27Q1,6488,2026-08-14,moneycontrol consolidated net sales,,moneycontrol.com,
+EICHERMOT,FY27Q2,7421,2026-11-14,moneycontrol consolidated net sales,,moneycontrol.com,
+ASHOKLEY,FY18Q2,6046,2017-11-14,moneycontrol standalone net sales,,moneycontrol.com,net sales used: other operating income has gaps
+ASHOKLEY,FY18Q3,7113,2018-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY18Q4,8772,2018-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY19Q1,6250,2018-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY19Q2,7480,2018-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY19Q3,6245,2019-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY19Q4,8722,2019-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY20Q1,5611,2019-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY20Q2,3867,2019-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY20Q3,3973,2020-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY20Q4,3838,2020-06-30,moneycontrol standalone net sales,,moneycontrol.com,COVID-extended deadline
+ASHOKLEY,FY21Q1,645,2020-09-15,moneycontrol standalone net sales,,moneycontrol.com,COVID-extended deadline
+ASHOKLEY,FY21Q2,2836,2020-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY21Q3,4813,2021-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY21Q4,6972,2021-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY22Q1,2950,2021-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY22Q2,4457,2021-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY22Q3,5503,2022-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY22Q4,8703,2022-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY23Q1,8434,2022-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY23Q2,8265,2022-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY23Q3,9029,2023-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY23Q4,11625,2023-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY24Q1,8189,2023-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY24Q2,9638,2023-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY24Q3,9231,2024-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY24Q4,11219,2024-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY25Q1,8598,2024-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY25Q2,8728,2024-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY25Q3,9436,2025-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY25Q4,11857,2025-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY26Q1,8681,2025-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY26Q2,9538,2025-11-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY26Q3,11477,2026-02-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY26Q4,14075,2026-05-30,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY27Q1,9582,2026-08-14,moneycontrol standalone net sales,,moneycontrol.com,
+ASHOKLEY,FY27Q2,13308,2026-11-14,moneycontrol standalone net sales,,moneycontrol.com,
